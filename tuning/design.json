@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "reference": 4194304,
+  "grid": {
+    "min_power": 17,
+    "max_power": 26,
+    "per_octave": 16
+  },
+  "primary_band": 0.1,
+  "other_bands": [
+    0.25,
+    0.05
+  ],
+  "train": {
+    "L": 1024,
+    "b": [
+      0.2,
+      0.3333333333333333,
+      0.45
+    ],
+    "z": [
+      8,
+      12,
+      16
+    ],
+    "x": [
+      [
+        1,
+        1
+      ],
+      [
+        0.5,
+        1.5
+      ]
+    ]
+  },
+  "RAVR": {
+    "B": 3,
+    "k0": [
+      4,
+      6,
+      8,
+      12
+    ],
+    "t0": [
+      3,
+      5,
+      8,
+      12
+    ],
+    "g0": [
+      2,
+      4
+    ],
+    "tau": [
+      1.5,
+      2,
+      2.25
+    ]
+  },
+  "SA": {
+    "cap": [
+      0.125,
+      0.5,
+      1.0
+    ],
+    "c0": [
+      0.015625,
+      0.03125,
+      0.0625,
+      0.125,
+      0.25,
+      0.5,
+      1,
+      2
+    ],
+    "nu": [
+      0.6,
+      0.75,
+      0.875,
+      0.95
+    ],
+    "discard": [
+      "full"
+    ]
+  },
+  "tuning": "Select one configuration per method. Minimize count of failures for sustained Q in [0.9,1.1] on training, then mean log samples (charge 2*nmax for a miss), then average positive excess above 1.1 and lexicographic ID.",
+  "accounting": "The tuning stage uses a common cap a. RAVR uses K floor(a/K) and SA uses a. Main figures use precisely matched counts."
+}

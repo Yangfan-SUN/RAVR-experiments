@@ -1,0 +1,22 @@
+{
+  "RAVR": {
+    "id": 77,
+    "discard": -1,
+    "parameters": [
+      12,
+      3,
+      4,
+      2.25
+    ]
+  },
+  "SA": {
+    "id": 78,
+    "discard": 0,
+    "parameters": [
+      1.0,
+      0.125,
+      0.875
+    ]
+  },
+  "design_sha256": "d082a0aa3dc7c5f7d27683de2ef84da1f7e0e63f179f60ae7c31fc343a87cbb9"
+}
